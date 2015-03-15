@@ -20,3 +20,8 @@ Il frigo ha due property:
 * led color
 * lcd string
 
+Il client e le things hanno delle property obbligatorie:
+
+* id con valore client indica che il messaggio sta venendo spedito da un client se è una thing allora non ha questo campo
+* thingid identifica l'id della thing se è una thing altrimenti se è un client identifica la thing con cui si vuole comunicare
+*action identifica la action che si vuole eseguire sulla thing o sul client
